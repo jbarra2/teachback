@@ -55,7 +55,7 @@
     "@prisma/client": "7.10.1",
     "@scalar/nextjs-api-reference": "^0.12.12",
     "@xyflow/react": "12.12.0",
-    "better-auth": "1.7.13",
+    "better-auth": "1.7.16",
     "next": "16.4.3",
     "openapi-fetch": "^0.17.0",
     "react": "19.3.0",
